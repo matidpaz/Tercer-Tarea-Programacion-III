@@ -1,0 +1,7 @@
+C:\Users\Matias\Desktop\practica C# nivel 3\Cafetera\Principal\bin\Debug\Principal.exe.config
+C:\Users\Matias\Desktop\practica C# nivel 3\Cafetera\Principal\bin\Debug\Principal.exe
+C:\Users\Matias\Desktop\practica C# nivel 3\Cafetera\Principal\bin\Debug\Principal.pdb
+C:\Users\Matias\Desktop\practica C# nivel 3\Cafetera\Principal\obj\Debug\Principal.csproj.AssemblyReference.cache
+C:\Users\Matias\Desktop\practica C# nivel 3\Cafetera\Principal\obj\Debug\Principal.csproj.CoreCompileInputs.cache
+C:\Users\Matias\Desktop\practica C# nivel 3\Cafetera\Principal\obj\Debug\Principal.exe
+C:\Users\Matias\Desktop\practica C# nivel 3\Cafetera\Principal\obj\Debug\Principal.pdb
